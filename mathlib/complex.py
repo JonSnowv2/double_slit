@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import math
 from numbers import Real
-from _validation import _validate_real
+from mathlib._validation import _validate_real
 
 __all__ = ["Complex"]
 
